@@ -1,5 +1,65 @@
 # Changelog
 
+## 1.4.5 - Fair Trade
+
+*December 24, 2026*
+
+Many late upgrades cost more than a match could pay for. 50 upgrade prices on 21 towers have changed, most of them down. No tower's stats changed.
+
+**Cheaper to max**
+
+- Nova Cannon $100,100 to $75,050. Gatling Hive $45,300 to $32,000. Merc King $61,850 to $48,450.
+- Railspire $58,200 to $49,900. Storm Caller $53,075 to $45,700. Prism Lancer $87,750 to $79,100. Solar Mirror Array $97,750 to $91,750.
+- Marserator: path A $13,000 to $9,850, path B $39,840 to $31,150.
+- Boomstack Cannon, Cinder Bellows, Blade Dancer, Thorn Warden, Harpoon Ballista, Gloom Alchemist and Skyguard Flak are cheaper to upgrade too.
+
+**Last upgrades that cost more**
+
+- They gave far more than they cost: Hex Breaker $9,000 (was $5,000), Mortar Dome $9,000 (was $6,500), Starfall Sage $24,000 (was $20,000).
+- Volt Jelly $7,500 (was $6,000), Spike Weaver $6,500 (was $5,200), Shard Halo $2,000 (was $1,700).
+
+**Harvester Mill**
+
+- You can place 7 of them, down from 8. Prices and income stay the same.
+
+**Shop**
+
+- Blade Dancer 750 Shards (was 1,000).
+- Kunai Shade 750 (was 550), Volt Jelly 750 (was 600), Hex Breaker 1,100 (was 900).
+
+**Fixed**
+
+- The list of versions on this page no longer covers the Back button. Scroll it to reach the older ones.
+
+## 1.4.0 - Three Kings
+
+*December 24, 2026*
+
+The final bosses of Easy, Normal and Hard were rebuilt from nothing: new bodies, new animations and new effects for every attack. And you can now keep the title screen you like.
+
+**The Thornhorn King**
+
+- A king carved out of living heartwood: antlers in flower, a beard of moss, a cloak of leaves, and a blight rose where his heart should be.
+- Briars burst out of the road when he stamps, kneels or drives his staff into the ground. He throws thorn lances and pulls a storm of petals out of the sky.
+- In phase two a throne of briars rears up behind him.
+
+**Cogheart**
+
+- Half engineer, half engine, with four long spider arms that weld, saw, walk and point.
+- His cannon fires one white beam, his glove holds a tower in lightning, and red-hot saws fall from the sky.
+- Core Pulse turns the whole road into a clock face, and your towers slow down with it.
+
+**Vulkaros**
+
+- A fallen king in black plate and gold, with nothing showing under the helm but two burning eyes.
+- Lava breaks through the road where he strikes. Wings of burning glass tear out of his back in phase two.
+- He walks one and a half times as fast as before.
+
+**Customize**
+
+- New in the main menu: pick your title screen. The first one, over the meadow at sunset, is back next to Liftoff.
+- When an update brings a new title screen it is shown first, and you can always change it back.
+
 ## 1.3.0 - Liftoff
 
 *December 23, 2026*

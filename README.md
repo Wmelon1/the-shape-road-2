@@ -4,14 +4,14 @@
 
 ![The title screen](pictures/title.jpg)
 
-> Current version: **1.3.0 "Liftoff"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
+> Current version: **1.4.5 "Fair Trade"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
 
-**Jump to:** [Download](#download) · [Features](#features) · [Marserator](#new-marserator) · [All 39 towers](#all-39-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
+**Jump to:** [Download](#download) · [Features](#features) · [New: three kings](#new-three-kings) · [Marserator](#marserator) · [All 39 towers](#all-39-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
 
 ## Download
 
 1. Open the [latest release](https://github.com/Wmelon1/the-shape-road-2/releases/latest).
-2. Download **TheShapeRoad2-v1.3.0-win64.zip** and unpack it anywhere you like.
+2. Download **TheShapeRoad2-v1.4.5-win64.zip** and unpack it anywhere you like.
 3. Run **ShapeRoad2.exe**.
 
 Windows may warn you the first time, because the game isn't signed: choose *More info*, then *Run anyway*. From then on the game looks after itself. When a newer version is out, the main menu says so, one click downloads it, and a restart swaps it in. Your progress stays.
@@ -19,6 +19,7 @@ Windows may warn you the first time, because the game isn't signed: choose *More
 ## Features
 
 - **39 towers in three classes**: 19 for offense, 14 for defense and 6 for support. Bring six to a match. Every upgrade changes the model, not just the numbers, and every tower has its own animations for resting, standing guard and attacking.
+- **Final bosses worth meeting**: every one has its own way of moving, its own attacks and a second phase. Briars tear up the road, red-hot saws fall from the sky, lava breaks through the ground.
 - **Upgrade paths**: Marserator is the first tower that splits in two. Pick a path at level 3, and the other one locks.
 - **176 enemies in five families**, among them 37 minibosses and 7 final bosses. They fly, hide, shield and heal each other, stun your towers and call for help. Final bosses change when they are hurt.
 - **Six modes**: Easy, Normal, Hard, Catastrophic, Void and Endless, from 20 waves to as many as you can take.
@@ -28,6 +29,7 @@ Windows may warn you the first time, because the game isn't signed: choose *More
 - **LAN co-op for up to four**, with everyone's pointers on screen, pings, chat and quick messages.
 - **Progress**: earn Shards and levels, unlock towers, finish daily quests, fill the bestiary, and beat your records. Five challenge modifiers pay extra for a harder match.
 - **An armory with a stage**: see any tower up close at any level, watch its animations, and read what the next upgrade changes.
+- **Title screens you can keep**: a big update can bring a new one, and Customize lets you go back to the one you like best.
 - **Hover anything** for a card with its health, armor, damage, range and what it can hit.
 - **Sandbox**: unlimited money, no limits, every tower to try, and up to ten times the speed.
 
@@ -37,7 +39,24 @@ Windows may warn you the first time, because the game isn't signed: choose *More
 | ![The Void](pictures/void.jpg) | ![A tower's card](pictures/hover.jpg) |
 | ![The armory](pictures/armory.jpg) | ![The bestiary](pictures/bestiary.jpg) |
 
-## New: Marserator
+## New: three kings
+
+The final bosses of Easy, Normal and Hard were rebuilt from nothing in 1.4: new bodies, new animations and new effects for every attack.
+
+![The Thornhorn King in full bloom](pictures/king-thornhorn.jpg)
+
+**The Thornhorn King** kneels, lays a hand on the ground and asks. What answers is briars. When he is hurt, the rose in his ribs takes his heart, and a throne of thorns rears up behind him.
+
+| Cogheart | Vulkaros |
+| --- | --- |
+| ![Cogheart winding up his Core Pulse](pictures/king-cogheart.jpg) | ![Vulkaros with his wings of burning glass](pictures/king-vulkaros.jpg) |
+| Four spider arms, a cannon for a hand, and a heart that turns the road into a clock and slows your towers with it. | A closed helm with two burning eyes, a roaring lion on his shield, and wings of burning glass when you make him angry. |
+
+And if you liked an older title screen better, keep it:
+
+![The Customize menu](pictures/customize.jpg)
+
+## Marserator
 
 A ranger from Mars with a three-shot burst pistol, and the star of update 1.3. She costs $300 to place and takes one of two paths after level 3.
 
@@ -66,24 +85,24 @@ They do the damage.
 | Tower | Tier | What it does | Place | Fully upgraded | Unlock |
 | --- | --- | --- | --- | --- | --- |
 | **Pellet Trooper** | Starter | A plucky orb-folk rifleman. Cheap, quick and dependable. | $125 | $2,750 | yours from the start |
-| **Shard Halo** | Starter | A floating seraph wrapped in spinning shard rings that fires at several enemies at once. | $275 | $3,575 | 300 Shards |
-| **Boomstack Cannon** | Starter | A stacked artillery turret with a soot-puffing chimney that lobs explosive shells. Ground only. | $500 | $9,000 | yours from the start |
-| **Gatling Hive** | Intermediate | A honeycomb gun-turret with a spinning barrel cluster. The longer it keeps firing, the faster it shoots. | $900 | $45,300 | 600 Shards |
-| **Cinder Bellows** | Intermediate | A furnace turret pumped by giant bellows. Breathes a cone of fire that burns everything in front of it. Ground only. | $500 | $11,400 | 750 Shards |
-| **Kunai Shade** | Intermediate | A swift orb-folk ninja who throws kunai at several enemies at once. Sees hidden enemies and hits them harder. | $450 | $9,400 | 550 Shards |
-| **Volt Jelly** | Intermediate | A drifting storm jellyfish whose lightning arcs from enemy to enemy. | $550 | $12,450 | 600 Shards |
+| **Shard Halo** | Starter | A floating seraph wrapped in spinning shard rings that fires at several enemies at once. | $275 | $3,875 | 300 Shards |
+| **Boomstack Cannon** | Starter | A stacked artillery turret with a soot-puffing chimney that lobs explosive shells. Ground only. | $500 | $7,800 | yours from the start |
+| **Gatling Hive** | Intermediate | A honeycomb gun-turret with a spinning barrel cluster. The longer it keeps firing, the faster it shoots. | $900 | $32,000 | 600 Shards |
+| **Cinder Bellows** | Intermediate | A furnace turret pumped by giant bellows. Breathes a cone of fire that burns everything in front of it. Ground only. | $500 | $8,800 | 750 Shards |
+| **Kunai Shade** | Intermediate | A swift orb-folk ninja who throws kunai at several enemies at once. Sees hidden enemies and hits them harder. | $450 | $9,400 | 750 Shards |
+| **Volt Jelly** | Intermediate | A drifting storm jellyfish whose lightning arcs from enemy to enemy. | $550 | $13,950 | 750 Shards |
 | **Comet Archer** | Intermediate | An orb-folk archer whose star-tipped arrows pierce whole lines of enemies, and sometimes land a triple-damage critical hit. | $600 | $19,550 | 900 Shards |
-| **Blade Dancer** | Intermediate | A graceful fighter whose orbiting blades shred everything nearby. Ground only. | $450 | $11,325 | 1,000 Shards |
-| **Mortar Dome** | Intermediate | A bunker that arcs heavy shells far across the map. Cannot hit nearby or flying enemies. | $650 | $11,250 | 800 Shards |
+| **Blade Dancer** | Intermediate | A graceful fighter whose orbiting blades shred everything nearby. Ground only. | $450 | $9,375 | 750 Shards |
+| **Mortar Dome** | Intermediate | A bunker that arcs heavy shells far across the map. Cannot hit nearby or flying enemies. | $650 | $13,750 | 800 Shards |
 | **Skypiercer Silo** | Advanced | An armored launch silo that fires homing missiles at several enemies. Missiles hit flying enemies extra hard. | $1,300 | $22,700 | 1,600 Shards |
-| **Storm Caller** | Advanced | An orb-folk weather witch who calls lightning down from her own storm cloud. Bolts can stun. | $2,800 | $53,075 | 1,700 Shards |
-| **Railspire** | Advanced | A towering sniper that fires piercing rail slugs across the whole field. | $3,500 | $58,200 | 1,900 Shards |
-| **Prism Lancer** | Advanced | A crystal-clad orb knight whose lance focuses a beam. Damage ramps up the longer it stays locked on. | $5,600 | $87,750 | 1,500 Shards |
-| **Nova Cannon** | Advanced | A star-forge cannon that slowly charges a miniature sun, then fires one enormous blast. | $7,950 | $100,100 | 2,200 Shards |
-| **Solar Mirror Array** | Advanced | A dish of golden mirrors that focuses sunlight into a searing beam, burning everything along its line. | $7,750 | $97,750 | 1,100 Shards |
-| **Starfall Sage** | Advanced | A floating orb-folk stargazer who calls burning meteors from the sky. Ability: Starfall. | $3,500 | $39,900 | 3,000 Shards |
-| **Merc King** | Advanced | A mercenary king with a score to settle with Vulkaros. He sends plain orb people down the road, armed ones from level 3, and backs them with a gilded hand cannon. Ability: Call to Arms. | $1,000 | $61,850 | 2,400 Shards |
-| **Marserator** | Advanced | A ranger from Mars with a three-shot burst pistol. After level 3 she picks a path: A stays cheap and lays electric traps, B carries a hunting rifle and an SMG into the late game. **Shock Trap**: Throws a trap onto the road. Every enemy that steps on it sets off a chain of lightning, until it runs out. **Shoulder Battery**: Her shoulder opens and a missile turret rises. While it is out, it fires on its own, and she hits harder and shoots faster. | $300 | $13,000 or $39,840 | 1,800 Shards |
+| **Storm Caller** | Advanced | An orb-folk weather witch who calls lightning down from her own storm cloud. Bolts can stun. | $2,800 | $45,700 | 1,700 Shards |
+| **Railspire** | Advanced | A towering sniper that fires piercing rail slugs across the whole field. | $3,500 | $49,900 | 1,900 Shards |
+| **Prism Lancer** | Advanced | A crystal-clad orb knight whose lance focuses a beam. Damage ramps up the longer it stays locked on. | $5,600 | $79,100 | 1,500 Shards |
+| **Nova Cannon** | Advanced | A star-forge cannon that slowly charges a miniature sun, then fires one enormous blast. | $7,950 | $75,050 | 2,200 Shards |
+| **Solar Mirror Array** | Advanced | A dish of golden mirrors that focuses sunlight into a searing beam, burning everything along its line. | $7,750 | $91,750 | 1,100 Shards |
+| **Starfall Sage** | Advanced | A floating orb-folk stargazer who calls burning meteors from the sky. Ability: Starfall. | $3,500 | $43,900 | 3,000 Shards |
+| **Merc King** | Advanced | A mercenary king with a score to settle with Vulkaros. He sends plain orb people down the road, armed ones from level 3, and backs them with a gilded hand cannon. Ability: Call to Arms. | $1,000 | $48,450 | 2,400 Shards |
+| **Marserator** | Advanced | A ranger from Mars with a three-shot burst pistol. After level 3 she picks a path: A stays cheap and lays electric traps, B carries a hunting rifle and an SMG into the late game. **Shock Trap**: Throws a trap onto the road. Every enemy that steps on it sets off a chain of lightning, until it runs out. **Shoulder Battery**: Her shoulder opens and a missile turret rises. While it is out, it fires on its own, and she hits harder and shoots faster. | $300 | $9,850 or $31,150 | 1,800 Shards |
 
 </details>
 
@@ -101,14 +120,14 @@ They slow, stun, trap, block and weaken.
 | **Frost Wisp** | Starter | A chilly crystal spirit that slows everything in range and chills it with frost pulses. | $275 | $3,575 | yours from the start |
 | **Bulwark Golem** | Starter | A guardian of floating boulders that slams the ground, stunning and crushing enemies around it. Ground only. **Quake**: Stun every ground enemy within 15 for 2.5s (bosses shrug it off). | $350 | $3,575 | yours from the start |
 | **Watcher Eye** | Intermediate | A floating eyeball creature that reveals hidden enemies so every tower can hit them. Fires a marking laser. | $350 | $8,750 | 500 Shards |
-| **Spike Weaver** | Intermediate | A plump spider spirit that weaves caltrop traps onto the road. Each trap hits several enemies before breaking. | $450 | $9,950 | 600 Shards |
+| **Spike Weaver** | Intermediate | A plump spider spirit that weaves caltrop traps onto the road. Each trap hits several enemies before breaking. | $450 | $11,250 | 600 Shards |
 | **Cryo Battery** | Intermediate | A refrigeration battery that lobs ice canisters. Each blast leaves enemies sluggish, and later freezes them solid. | $450 | $11,800 | 700 Shards |
-| **Thorn Warden** | Intermediate | A bramble beast with antlers that grows a thorny wall across the road. Ground enemies must break it. | $500 | $5,650 | 800 Shards |
-| **Harpoon Ballista** | Intermediate | A siege crossbow that fires barbed harpoons. Harpoons pierce, pin smaller enemies in place and hit big foes harder. | $500 | $15,525 | 800 Shards |
-| **Gloom Alchemist** | Intermediate | A goggled orb-folk alchemist who hurls bubbling flasks. Acid strips armor, burns over time and slows. Hits flying enemies. | $500 | $13,200 | 850 Shards |
-| **Hex Breaker** | Intermediate | A hooded mask spirit that shatters shields and curses armor, making enemies take more damage. | $550 | $7,800 | 900 Shards |
+| **Thorn Warden** | Intermediate | A bramble beast with antlers that grows a thorny wall across the road. Ground enemies must break it. | $500 | $4,550 | 800 Shards |
+| **Harpoon Ballista** | Intermediate | A siege crossbow that fires barbed harpoons. Harpoons pierce, pin smaller enemies in place and hit big foes harder. | $500 | $13,475 | 800 Shards |
+| **Gloom Alchemist** | Intermediate | A goggled orb-folk alchemist who hurls bubbling flasks. Acid strips armor, burns over time and slows. Hits flying enemies. | $500 | $12,200 | 850 Shards |
+| **Hex Breaker** | Intermediate | A hooded mask spirit that shatters shields and curses armor, making enemies take more damage. | $550 | $11,800 | 1,100 Shards |
 | **Bellhammer Paladin** | Intermediate | An armored orb-folk paladin with a bell-headed war hammer. Smashes everything in front of it, stunning and knocking foes back. Ground only. | $550 | $13,050 | 900 Shards |
-| **Skyguard Flak** | Intermediate | Anti-air specialist. Deals triple damage to flying enemies, but its shells only graze ground enemies (40% damage). | $1,500 | $23,410 | 800 Shards |
+| **Skyguard Flak** | Intermediate | Anti-air specialist. Deals triple damage to flying enemies, but its shells only graze ground enemies (40% damage). | $1,500 | $22,350 | 800 Shards |
 | **Chainbinder** | Intermediate | A hooded orb-folk warden who hurls spectral chains that hold enemies in place. Bosses and minibosses can't be held, so the chains drag them to a crawl instead. | $650 | $14,550 | 1,100 Shards |
 | **Gravity Monk** | Advanced | A meditating void monk whose dark orb drags enemies backwards along the road. Ability (Lv3): Singularity. | $1,100 | $21,800 | 1,100 Shards |
 | **Vehicle Base** | Advanced | A futuristic motor pool that builds hover vehicles and sends them down the road. Fill its queues with any vehicles you like: all different, all the same, or leave one empty. | $2,000 | $78,606 | 2,600 Shards |
@@ -143,9 +162,9 @@ They earn, mend and make the others better.
 
 | Boss | Waits at the end of | Health | Who that is |
 | --- | --- | --- | --- |
-| **The Thornhorn King** | Easy | 10,500 | A bramble giant with blossoming antlers and a crown melted down from tower gold. He raises roots and throws thorns. |
-| **Cogheart, the Iron Artificer** | Normal | 50,000 | The engineer who built the Clockwork Brigade, and rebuilt half of himself out of it. |
-| **Vulkaros, the Mercenary King** | Hard | 200,000 | Living magma in obsidian and gold, with a greatsword called Kingsbane. Merc King has a score to settle with him. |
+| **The Thornhorn King** | Easy | 10,500 | A king carved out of living heartwood, with antlers in flower, a cloak of leaves and a blight rose in his ribs. He kneels, asks the earth for help, and it answers with briars. |
+| **Cogheart, the Iron Artificer** | Normal | 50,000 | The engineer who built the Clockwork Brigade, and rebuilt half of himself out of it. Four spider arms, a cannon for a hand, and a clock that slows your towers down. |
+| **Vulkaros, the Mercenary King** | Hard | 200,000 | A fallen king of living magma in black plate and gold, with a lion on his shield and a greatsword called Kingsbane. Merc King has a score to settle with him. |
 | **Vaelgor, the Ancient Titan** | Catastrophic | 1,000,000 | A mountain that was worshipped until it slept. A temple fell down on its back, and a forest grew over the rubble. |
 | **Vorthane, the Nightfall Blade** | Void | 550,000 | The Exomonarch's sword: a lord in black void-glass who walks like an execution. |
 | **Nyxara, the Still Tempest** | Void | 550,000 | The Exomonarch's mind: she sits blindfolded on a lotus, a wheel of eight crystal swords turning behind her. |
