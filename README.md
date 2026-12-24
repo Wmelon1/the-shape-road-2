@@ -1,28 +1,202 @@
 # The Shape Road 2
 
-A 3D tower defence where every tower and every enemy is built out of shapes. Hold the road on your own, or with up to three friends on the same network.
+**A 3D tower defence where every tower and every enemy is built out of shapes.** The road runs through five worlds, and something is coming down it. Hold it with 39 towers, from glossy orb-folk heroes to clockwork turrets and crystal spirits, on your own or with up to three friends on the same network.
 
-![The title screen](title.png)
+![The title screen](pictures/title.jpg)
+
+> Current version: **1.3.0 "Liftoff"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
+
+**Jump to:** [Download](#download) · [Features](#features) · [Marserator](#new-marserator) · [All 39 towers](#all-39-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
 
 ## Download
 
-1. Get the newest **`TheShapeRoad2-...-win64.zip`** from the [latest release](../../releases/latest). If there is a second one (`-win64-2.zip`), take that too.
-2. Unpack it anywhere you like (both into the same folder).
-3. Start `ShapeRoad2.exe`.
+1. Open the [latest release](https://github.com/Wmelon1/the-shape-road-2/releases/latest).
+2. Download **TheShapeRoad2-v1.3.0-win64.zip** and unpack it anywhere you like.
+3. Run **ShapeRoad2.exe**.
 
-Windows may warn you the first time, because the game isn't signed: choose *More info*, then *Run anyway*.
+Windows may warn you the first time, because the game isn't signed: choose *More info*, then *Run anyway*. From then on the game looks after itself. When a newer version is out, the main menu says so, one click downloads it, and a restart swaps it in. Your progress stays.
 
-From then on the game looks after itself. When a newer version is out, the main menu says so; one click downloads it, and a restart swaps it in. Your progress stays as it is.
+## Features
 
-## What's in it
+- **39 towers in three classes**: 19 for offense, 14 for defense and 6 for support. Bring six to a match. Every upgrade changes the model, not just the numbers, and every tower has its own animations for resting, standing guard and attacking.
+- **Upgrade paths**: Marserator is the first tower that splits in two. Pick a path at level 3, and the other one locks.
+- **176 enemies in five families**, among them 37 minibosses and 7 final bosses. They fly, hide, shield and heal each other, stun your towers and call for help. Final bosses change when they are hurt.
+- **Six modes**: Easy, Normal, Hard, Catastrophic, Void and Endless, from 20 waves to as many as you can take.
+- **25 maps in five worlds**, each with its own light, weather and music. The hard ones have two gates and two Cores to defend at once.
+- **Units on the road**: Merc King and Vehicle Base send their own people, hover vehicles and drones to meet the enemy halfway.
+- **Abilities on their own keys**: call meteors, shake the ground, hold a whole wave still, throw electric traps or open a missile turret on a shoulder.
+- **LAN co-op for up to four**, with everyone's pointers on screen, pings, chat and quick messages.
+- **Progress**: earn Shards and levels, unlock towers, finish daily quests, fill the bestiary, and beat your records. Five challenge modifiers pay extra for a harder match.
+- **An armory with a stage**: see any tower up close at any level, watch its animations, and read what the next upgrade changes.
+- **Hover anything** for a card with its health, armor, damage, range and what it can hit.
+- **Sandbox**: unlimited money, no limits, every tower to try, and up to ten times the speed.
 
-- 39 towers in three classes, each with its own model, animations and upgrades, and the first one with two upgrade paths
-- 25 maps in five worlds: grasslands, clockwork, magma, ancient ruins and the void
-- Five difficulties and an endless mode, with bosses that fight back
-- LAN co-op for up to four players
-- Challenge modifiers, daily quests, a bestiary and a sandbox
+| | |
+| --- | --- |
+| ![A late wave](pictures/match.jpg) | ![Vulkaros on the road](pictures/boss.jpg) |
+| ![The Void](pictures/void.jpg) | ![A tower's card](pictures/hover.jpg) |
+| ![The armory](pictures/armory.jpg) | ![The bestiary](pictures/bestiary.jpg) |
 
-![Marserator at work](match.png)
+## New: Marserator
+
+A ranger from Mars with a three-shot burst pistol, and the star of update 1.3. She costs $300 to place and takes one of two paths after level 3.
+
+![Choosing her path](pictures/paths.jpg)
+
+| | Path A: Storm Trapper | Path B: Star Huntress |
+| --- | --- | --- |
+| Good for | Early and middle game, cheap and steady | Late game |
+| Weapons | Burst pistol, up to 90 damage a second | A hunting rifle at a sniper's range, and a burst SMG she draws when somebody comes close: 100 far away, 320 up close |
+| Can hit | Ground, flying, hidden | Ground, hidden |
+| Ability | **Shock Trap**: whoever steps on it sets off a chain of lightning through up to 8 enemies | **Shoulder Battery**: a missile turret rises from her shoulder, and she hits harder and faster while it is out |
+
+## All 39 towers
+
+Every one of them at its last level.
+
+### Offense
+
+They do the damage.
+
+![All offense towers](pictures/towers-offense.jpg)
+
+<details>
+<summary><b>What each offense tower does, and what it costs</b></summary>
+
+| Tower | Tier | What it does | Place | Fully upgraded | Unlock |
+| --- | --- | --- | --- | --- | --- |
+| **Pellet Trooper** | Starter | A plucky orb-folk rifleman. Cheap, quick and dependable. | $125 | $2,750 | yours from the start |
+| **Shard Halo** | Starter | A floating seraph wrapped in spinning shard rings that fires at several enemies at once. | $275 | $3,575 | 300 Shards |
+| **Boomstack Cannon** | Starter | A stacked artillery turret with a soot-puffing chimney that lobs explosive shells. Ground only. | $500 | $9,000 | yours from the start |
+| **Gatling Hive** | Intermediate | A honeycomb gun-turret with a spinning barrel cluster. The longer it keeps firing, the faster it shoots. | $900 | $45,300 | 600 Shards |
+| **Cinder Bellows** | Intermediate | A furnace turret pumped by giant bellows. Breathes a cone of fire that burns everything in front of it. Ground only. | $500 | $11,400 | 750 Shards |
+| **Kunai Shade** | Intermediate | A swift orb-folk ninja who throws kunai at several enemies at once. Sees hidden enemies and hits them harder. | $450 | $9,400 | 550 Shards |
+| **Volt Jelly** | Intermediate | A drifting storm jellyfish whose lightning arcs from enemy to enemy. | $550 | $12,450 | 600 Shards |
+| **Comet Archer** | Intermediate | An orb-folk archer whose star-tipped arrows pierce whole lines of enemies, and sometimes land a triple-damage critical hit. | $600 | $19,550 | 900 Shards |
+| **Blade Dancer** | Intermediate | A graceful fighter whose orbiting blades shred everything nearby. Ground only. | $450 | $11,325 | 1,000 Shards |
+| **Mortar Dome** | Intermediate | A bunker that arcs heavy shells far across the map. Cannot hit nearby or flying enemies. | $650 | $11,250 | 800 Shards |
+| **Skypiercer Silo** | Advanced | An armored launch silo that fires homing missiles at several enemies. Missiles hit flying enemies extra hard. | $1,300 | $22,700 | 1,600 Shards |
+| **Storm Caller** | Advanced | An orb-folk weather witch who calls lightning down from her own storm cloud. Bolts can stun. | $2,800 | $53,075 | 1,700 Shards |
+| **Railspire** | Advanced | A towering sniper that fires piercing rail slugs across the whole field. | $3,500 | $58,200 | 1,900 Shards |
+| **Prism Lancer** | Advanced | A crystal-clad orb knight whose lance focuses a beam. Damage ramps up the longer it stays locked on. | $5,600 | $87,750 | 1,500 Shards |
+| **Nova Cannon** | Advanced | A star-forge cannon that slowly charges a miniature sun, then fires one enormous blast. | $7,950 | $100,100 | 2,200 Shards |
+| **Solar Mirror Array** | Advanced | A dish of golden mirrors that focuses sunlight into a searing beam, burning everything along its line. | $7,750 | $97,750 | 1,100 Shards |
+| **Starfall Sage** | Advanced | A floating orb-folk stargazer who calls burning meteors from the sky. Ability: Starfall. | $3,500 | $39,900 | 3,000 Shards |
+| **Merc King** | Advanced | A mercenary king with a score to settle with Vulkaros. He sends plain orb people down the road, armed ones from level 3, and backs them with a gilded hand cannon. Ability: Call to Arms. | $1,000 | $61,850 | 2,400 Shards |
+| **Marserator** | Advanced | A ranger from Mars with a three-shot burst pistol. After level 3 she picks a path: A stays cheap and lays electric traps, B carries a hunting rifle and an SMG into the late game. **Shock Trap**: Throws a trap onto the road. Every enemy that steps on it sets off a chain of lightning, until it runs out. **Shoulder Battery**: Her shoulder opens and a missile turret rises. While it is out, it fires on its own, and she hits harder and shoots faster. | $300 | $13,000 or $39,840 | 1,800 Shards |
+
+</details>
+
+### Defense
+
+They slow, stun, trap, block and weaken.
+
+![All defense towers](pictures/towers-defense.jpg)
+
+<details>
+<summary><b>What each defense tower does, and what it costs</b></summary>
+
+| Tower | Tier | What it does | Place | Fully upgraded | Unlock |
+| --- | --- | --- | --- | --- | --- |
+| **Frost Wisp** | Starter | A chilly crystal spirit that slows everything in range and chills it with frost pulses. | $275 | $3,575 | yours from the start |
+| **Bulwark Golem** | Starter | A guardian of floating boulders that slams the ground, stunning and crushing enemies around it. Ground only. **Quake**: Stun every ground enemy within 15 for 2.5s (bosses shrug it off). | $350 | $3,575 | yours from the start |
+| **Watcher Eye** | Intermediate | A floating eyeball creature that reveals hidden enemies so every tower can hit them. Fires a marking laser. | $350 | $8,750 | 500 Shards |
+| **Spike Weaver** | Intermediate | A plump spider spirit that weaves caltrop traps onto the road. Each trap hits several enemies before breaking. | $450 | $9,950 | 600 Shards |
+| **Cryo Battery** | Intermediate | A refrigeration battery that lobs ice canisters. Each blast leaves enemies sluggish, and later freezes them solid. | $450 | $11,800 | 700 Shards |
+| **Thorn Warden** | Intermediate | A bramble beast with antlers that grows a thorny wall across the road. Ground enemies must break it. | $500 | $5,650 | 800 Shards |
+| **Harpoon Ballista** | Intermediate | A siege crossbow that fires barbed harpoons. Harpoons pierce, pin smaller enemies in place and hit big foes harder. | $500 | $15,525 | 800 Shards |
+| **Gloom Alchemist** | Intermediate | A goggled orb-folk alchemist who hurls bubbling flasks. Acid strips armor, burns over time and slows. Hits flying enemies. | $500 | $13,200 | 850 Shards |
+| **Hex Breaker** | Intermediate | A hooded mask spirit that shatters shields and curses armor, making enemies take more damage. | $550 | $7,800 | 900 Shards |
+| **Bellhammer Paladin** | Intermediate | An armored orb-folk paladin with a bell-headed war hammer. Smashes everything in front of it, stunning and knocking foes back. Ground only. | $550 | $13,050 | 900 Shards |
+| **Skyguard Flak** | Intermediate | Anti-air specialist. Deals triple damage to flying enemies, but its shells only graze ground enemies (40% damage). | $1,500 | $23,410 | 800 Shards |
+| **Chainbinder** | Intermediate | A hooded orb-folk warden who hurls spectral chains that hold enemies in place. Bosses and minibosses can't be held, so the chains drag them to a crawl instead. | $650 | $14,550 | 1,100 Shards |
+| **Gravity Monk** | Advanced | A meditating void monk whose dark orb drags enemies backwards along the road. Ability (Lv3): Singularity. | $1,100 | $21,800 | 1,100 Shards |
+| **Vehicle Base** | Advanced | A futuristic motor pool that builds hover vehicles and sends them down the road. Fill its queues with any vehicles you like: all different, all the same, or leave one empty. | $2,000 | $78,606 | 2,600 Shards |
+
+</details>
+
+### Support
+
+They earn, mend and make the others better.
+
+![All support towers](pictures/towers-support.jpg)
+
+<details>
+<summary><b>What each support tower does, and what it costs</b></summary>
+
+| Tower | Tier | What it does | Place | Fully upgraded | Unlock |
+| --- | --- | --- | --- | --- | --- |
+| **Harvester Mill** | Starter | A windmill farm that earns cash at the end of every wave. | $250 | $10,900 | yours from the start |
+| **War Drummer** | Starter | An orb-folk drummer whose war rhythm makes nearby towers attack faster. | $300 | $2,700 | yours from the start |
+| **Beacon Spire** | Intermediate | A lighthouse that extends the range of nearby towers. Later grants detection. | $450 | $5,500 | 500 Shards |
+| **Forge Smith** | Intermediate | An orb-folk blacksmith who makes upgrades for nearby towers cheaper, and later sharpens them. | $500 | $8,100 | 750 Shards |
+| **Mender Lantern** | Intermediate | Restores Core health every wave and shortens stuns on nearby towers. | $500 | $6,350 | 1,000 Shards |
+| **Commander** | Advanced | An orb-folk officer who boosts damage of nearby towers. Ability: Rally makes every tower fire faster for a while. | $1,000 | $21,000 | 1,200 Shards |
+
+</details>
+
+**Tiers**: Starter towers are cheap and strong early. Intermediate towers are all-rounders and specialists. Advanced towers cost a lot and carry the late game.
+
+## The final bosses
+
+![The final bosses](pictures/bosses.jpg)
+
+| Boss | Waits at the end of | Health | Who that is |
+| --- | --- | --- | --- |
+| **The Thornhorn King** | Easy | 10,500 | A bramble giant with blossoming antlers and a crown melted down from tower gold. He raises roots and throws thorns. |
+| **Cogheart, the Iron Artificer** | Normal | 50,000 | The engineer who built the Clockwork Brigade, and rebuilt half of himself out of it. |
+| **Vulkaros, the Mercenary King** | Hard | 200,000 | Living magma in obsidian and gold, with a greatsword called Kingsbane. Merc King has a score to settle with him. |
+| **Vaelgor, the Ancient Titan** | Catastrophic | 1,000,000 | A mountain that was worshipped until it slept. A temple fell down on its back, and a forest grew over the rubble. |
+| **Vorthane, the Nightfall Blade** | Void | 550,000 | The Exomonarch's sword: a lord in black void-glass who walks like an execution. |
+| **Nyxara, the Still Tempest** | Void | 550,000 | The Exomonarch's mind: she sits blindfolded on a lotus, a wheel of eight crystal swords turning behind her. |
+| **The Exomonarch** | Void | 900,000 | The goddess of the void. She hardly moves. A finger, a turn of the head, and the sky comes down. |
+
+They attack your towers, call their armies, and change once you have hurt them enough. Vorthane and Nyxara come before their queen does.
+
+## Minibosses and enemies
+
+37 minibosses walk in along the way, each with an attack of its own. Harder ones pay more. Here are 18 of them:
+
+![Some of the minibosses](pictures/minibosses.jpg)
+
+And some of the rank and file, five from each family:
+
+![Some of the enemies](pictures/enemies.jpg)
+
+| Family | Mode | Kinds |
+| --- | --- | --- |
+| Meadow Sprites | Easy | 12 |
+| Clockwork Brigade | Normal | 26 |
+| Obsidian Legion | Hard | 35 |
+| Ancient Ruins | Catastrophic | 46 |
+| The Void | Void | 57 |
+
+Later waves send older enemies back changed: hulking, quickened, cloaked, regenerating, armored, shielded, taunting or unstoppable.
+
+## Modes and maps
+
+| Mode | Waves | Lives | Starting cash | Who comes |
+| --- | --- | --- | --- | --- |
+| **Easy** | 20 | 150 | $700 | Meadow Sprites |
+| **Normal** | 30 | 100 | $650 | Clockwork Brigade |
+| **Hard** | 35 | 80 | $650 | Obsidian Legion |
+| **Catastrophic** | 45 | 60 | $800 | Ancient Ruins |
+| **Void** | 50 | 50 | $3,000 | The Void |
+| **Endless** | no end | 100 | $800 | Every family, one after another |
+
+| World | What it looks like | Maps |
+| --- | --- | --- |
+| **Grasslands** | Overgrown fields, ponds and windmills | Ribbon Fields, Butterfly Garden, Stillwater Fen, Splitoak Vale, Hedgerow Tangle |
+| **Clockwork Works** | Conveyor belts, lamps and pits at night | Brassgate Avenue, Foundry Switchyard, Cogtooth Circuit, The Twin Flywheels, Midnight Shift |
+| **Magma Wastes** | Lava lakes, volcanoes and ash | The Coiled Wyrm, Wyrmbone Trail, Forked Tongue, Ramhorn Gorge, Caldera Divide |
+| **Ancient Ruins** | Fallen temples in a low sun | Amphitheatre of Echoes, Meander Court, Court of the Serpent Idol, Temple of Two Suns, Sundered Colonnade |
+| **The Void** | Glass trees and dead stars, far from anywhere | Orrery of Dust, Glasswood Drift, Spiral of Broken Stars, Event Horizon, The Pale Constellation |
+
+Catastrophic is fought in the Ancient Ruins and Void in the Void. The other modes go anywhere.
+
+![Choosing a map](pictures/maps.jpg)
+
+**Challenge modifiers** make a match harder and pay more Shards: Swift Foes (enemies 20% faster), Tough Hides (30% more health), Empty Pockets (40% less starting cash), Lone Fighters (no support towers) and Glass Core (a quarter of the lives).
 
 ## Controls
 
@@ -30,15 +204,48 @@ From then on the game looks after itself. When a newer version is out, the main 
 | --- | --- |
 | 1 - 6 | Pick a tower to build |
 | Left click | Place or select (Shift keeps placing) |
-| U, X, T | Upgrade, sell, targeting |
-| I | The second upgrade path, where a tower has one |
-| F R Z B N | Abilities |
+| Right click, Esc | Cancel, deselect |
+| U | Upgrade (path A where a tower's paths part) |
+| I | Path B |
+| X, T | Sell, change what it aims at |
+| F R Z B N | Abilities: each kind of tower gets its own key |
 | Space | Start or skip a wave |
-| W A S D, mouse wheel, Q E | Move, zoom and turn the camera |
+| + and - | Game speed |
+| W A S D, right-drag | Move the camera |
+| Mouse wheel | Zoom, or turn the tower you are placing |
+| Q, E | Turn the camera |
+| C, Home | Free camera, back to the whole map |
+| Enter, V, G | Chat, quick messages, ping |
+| H | Show or hide the key hints |
+| Alt + Enter | Fullscreen |
+
+## LAN co-op
+
+Everyone needs the same version and has to be on the same network. One player chooses **Host LAN Game**. The others choose **Join LAN Game** and see it in the list, or type the host's IP address. The first time you host, let the game through the Windows firewall on **private** networks (it uses UDP port 7777).
+
+Everybody has their own money and builds their own towers. Alone you can place 40 towers. In a pair it is 30 each, with three players 25, and with four 20.
+
+## Questions
+
+**Windows says it protected my PC.** The game isn't signed, which costs money every year. Choose *More info*, then *Run anyway*.
+
+**Where is my progress?** In `ShapeRoad2/Saved/SaveGames`, inside the game's folder. Copy it to take your progress to another PC. Updates never touch it.
+
+**It runs slowly.** Settings, Graphics: lower the render resolution first, then the shadows.
+
+**Does it go online?** Only to ask GitHub whether a newer version is out, when it starts. You can switch that off under Settings, Game.
+
+**Can we play over the internet?** Not directly. Co-op looks for games on your own network.
 
 ## You need
 
-Windows 10 or 11 (64-bit) and a graphics card that runs DirectX 12. Settings, Graphics has lower levels for slower PCs.
+- Windows 10 or 11, 64-bit
+- A graphics card that runs DirectX 12
+- About 2.5 GB of free space (twice that while it updates itself)
+
+## What's changed
+
+Every version is in the [changelog](CHANGELOG.md).
 
 ## Notices
 
