@@ -1,24 +1,28 @@
 # The Shape Road 2
 
-**A 3D tower defence where every tower and every enemy is built out of shapes.** The road runs through five worlds, and something is coming down it. Hold it with 39 towers, from glossy orb-folk heroes to clockwork turrets and crystal spirits, on your own or with up to three friends on the same network.
+**A 3D tower defence where every tower and every enemy is built out of shapes.** The road runs through five worlds, and something is coming down it. Hold it with 40 towers, from glossy orb-folk heroes to clockwork turrets and crystal spirits, on your own or with up to three friends on the same network.
 
 ![The title screen](pictures/title.jpg)
 
-> Current version: **1.4.5 "Fair Trade"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
+> Current version: **1.5.0 "Standoff"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
 
-**Jump to:** [Download](#download) · [Features](#features) · [New: three kings](#new-three-kings) · [Marserator](#marserator) · [All 39 towers](#all-39-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
+**Jump to:** [Download](#download) · [Features](#features) · [New: the standoff](#new-the-standoff) · [Controllers](#controllers-and-handhelds) · [Three kings](#three-kings) · [Marserator](#marserator) · [All 40 towers](#all-40-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
 
 ## Download
 
-1. Open the [latest release](https://github.com/Wmelon1/the-shape-road-2/releases/latest).
-2. Download **TheShapeRoad2-v1.4.5-win64.zip** and unpack it anywhere you like.
-3. Run **ShapeRoad2.exe**.
+| You play on | Download |
+| --- | --- |
+| **Windows PC**, mouse and keyboard | [TheShapeRoad2-v1.5.0-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.0/TheShapeRoad2-v1.5.0-win64.zip) |
+| **Windows PC**, Xbox or PlayStation controller | [TheShapeRoad2-v1.5.0-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.0/TheShapeRoad2-v1.5.0-win64.zip) (the same one: just plug the controller in) |
+| **ROG Ally**, Ally X, Xbox Ally, Legion Go, MSI Claw and other Windows handhelds | [TheShapeRoad2-v1.5.0-ROG-Ally-handheld.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.0/TheShapeRoad2-v1.5.0-ROG-Ally-handheld.zip) |
+
+Unpack it anywhere you like and run **ShapeRoad2.exe**. All versions are on the [releases page](https://github.com/Wmelon1/the-shape-road-2/releases).
 
 Windows may warn you the first time, because the game isn't signed: choose *More info*, then *Run anyway*. From then on the game looks after itself. When a newer version is out, the main menu says so, one click downloads it, and a restart swaps it in. Your progress stays.
 
 ## Features
 
-- **39 towers in three classes**: 19 for offense, 14 for defense and 6 for support. Bring six to a match. Every upgrade changes the model, not just the numbers, and every tower has its own animations for resting, standing guard and attacking.
+- **40 towers in three classes**: 19 for offense, 15 for defense and 6 for support. Bring six to a match. Every upgrade changes the model, not just the numbers, and every tower has its own animations for resting, standing guard and attacking.
 - **Final bosses worth meeting**: every one has its own way of moving, its own attacks and a second phase. Briars tear up the road, red-hot saws fall from the sky, lava breaks through the ground.
 - **Upgrade paths**: Marserator is the first tower that splits in two. Pick a path at level 3, and the other one locks.
 - **176 enemies in five families**, among them 37 minibosses and 7 final bosses. They fly, hide, shield and heal each other, stun your towers and call for help. Final bosses change when they are hurt.
@@ -26,6 +30,8 @@ Windows may warn you the first time, because the game isn't signed: choose *More
 - **25 maps in five worlds**, each with its own light, weather and music. The hard ones have two gates and two Cores to defend at once.
 - **Units on the road**: Merc King and Vehicle Base send their own people, hover vehicles and drones to meet the enemy halfway.
 - **Abilities on their own keys**: call meteors, shake the ground, hold a whole wave still, throw electric traps or open a missile turret on a shoulder.
+- **Controllers**: every menu and every match with an Xbox or PlayStation controller, with its own button pictures on the screen.
+- **Made to fit the ROG Ally** and other Windows handhelds: it sets itself up for them.
 - **LAN co-op for up to four**, with everyone's pointers on screen, pings, chat and quick messages.
 - **Progress**: earn Shards and levels, unlock towers, finish daily quests, fill the bestiary, and beat your records. Five challenge modifiers pay extra for a harder match.
 - **An armory with a stage**: see any tower up close at any level, watch its animations, and read what the next upgrade changes.
@@ -39,7 +45,28 @@ Windows may warn you the first time, because the game isn't signed: choose *More
 | ![The Void](pictures/void.jpg) | ![A tower's card](pictures/hover.jpg) |
 | ![The armory](pictures/armory.jpg) | ![The bestiary](pictures/bestiary.jpg) |
 
-## New: three kings
+## New: the standoff
+
+Update 1.5 brings the most expensive tower in the game, and the first tower with a second look.
+
+![The Mechanical Bird over the road](pictures/bird.jpg)
+
+**The Mechanical Bird** has no range of its own. It flies from tower to tower, yours or a teammate's, and fights inside their circles, always where the first enemy is. Two railguns on its shoulders never stop. Two lasers in its eyes burn until they overheat. At level 5 it calls the **Eternal Aegis**: a laser cannon as big as itself that flies in, opens up and fires four plasma rays.
+
+| Aether Apex, its first skin | The god it calls |
+| --- | --- |
+| ![Aether Apex breathing fire](pictures/apex.jpg) | ![The magma god firing](pictures/god.jpg) |
+| The same tower as a phoenix of living fire. Choose it in the armory, under Look. | Its Eternal Aegis is a god of magma rock, and its ray leaves the ground burning. |
+
+## Controllers and handhelds
+
+![Playing with a controller](pictures/controller.jpg)
+
+Plug in an Xbox or PlayStation controller and press a button: the game switches over, shows that controller's buttons, and tells you at every moment what they do. Move the mouse and it switches back.
+
+On a **ROG Ally** and other Windows handhelds the game sets itself up the first time it starts: full screen, bigger text, graphics that match the chip, and a render resolution that adjusts itself to stay smooth. If the sticks move a mouse pointer there, the handheld is in desktop mode: press the Command Center button and set Control Mode to Gamepad.
+
+## Three kings
 
 The final bosses of Easy, Normal and Hard were rebuilt from nothing in 1.4: new bodies, new animations and new effects for every attack.
 
@@ -69,7 +96,7 @@ A ranger from Mars with a three-shot burst pistol, and the star of update 1.3. S
 | Can hit | Ground, flying, hidden | Ground, hidden |
 | Ability | **Shock Trap**: whoever steps on it sets off a chain of lightning through up to 8 enemies | **Shoulder Battery**: a missile turret rises from her shoulder, and she hits harder and faster while it is out |
 
-## All 39 towers
+## All 40 towers
 
 Every one of them at its last level.
 
@@ -131,6 +158,7 @@ They slow, stun, trap, block and weaken.
 | **Chainbinder** | Intermediate | A hooded orb-folk warden who hurls spectral chains that hold enemies in place. Bosses and minibosses can't be held, so the chains drag them to a crawl instead. | $650 | $14,550 | 1,100 Shards |
 | **Gravity Monk** | Advanced | A meditating void monk whose dark orb drags enemies backwards along the road. Ability (Lv3): Singularity. | $1,100 | $21,800 | 1,100 Shards |
 | **Vehicle Base** | Advanced | A futuristic motor pool that builds hover vehicles and sends them down the road. Fill its queues with any vehicles you like: all different, all the same, or leave one empty. | $2,000 | $78,606 | 2,600 Shards |
+| **The Mechanical Bird** | Advanced | A robot raptor with railguns on its shoulders and lasers in its eyes. It has no range of its own: it fights inside other attacking towers' ranges, yours or a teammate's, and zips on when the first enemy does. Only the eyes hit hidden enemies; they overheat, but the shoulders never stop. **Eternal Aegis**: Calls down a laser cannon as big as the bird. It opens up, charges and fires 4 wide plasma rays, 3 seconds apart, for 5,000 damage each, then flies off. | $10,000 | $143,995 | 7,750 Shards |
 
 </details>
 
@@ -238,6 +266,24 @@ Catastrophic is fought in the Ancient Ruins and Void in the Void. The other mode
 | H | Show or hide the key hints |
 | Alt + Enter | Fullscreen |
 
+| Xbox | PlayStation | What it does |
+| --- | --- | --- |
+| Left stick | Left stick | Move the pointer; the view follows at the edge |
+| Right stick | Right stick | Turn the view, zoom |
+| LB, RB | L1, R1 | Pick a tower to build |
+| A | Cross | Place or select |
+| B | Circle | Cancel, back |
+| X | Square | Upgrade, or turn the tower in your hand |
+| Y | Triangle | Targeting, path B, swap towers |
+| LT held + A B X Y RB | L2 held + the same | Abilities |
+| RT held + A | R2 held + Cross | Keep placing the same tower |
+| RT held + X | R2 held + Square | Sell |
+| RT held + LB, RB | R2 held + L1, R1 | Game speed |
+| RT held + Y, B | R2 held + Triangle, Circle | Ping, quick messages |
+| D-pad | D-pad | Move through the panels on the screen |
+| View, Menu | Create, Options | Start or skip a wave, pause |
+| Left stick pressed, right stick pressed | The same | Free camera, back to the whole map |
+
 ## LAN co-op
 
 Everyone needs the same version and has to be on the same network. One player chooses **Host LAN Game**. The others choose **Join LAN Game** and see it in the list, or type the host's IP address. The first time you host, let the game through the Windows firewall on **private** networks (it uses UDP port 7777).
@@ -251,6 +297,10 @@ Everybody has their own money and builds their own towers. Alone you can place 4
 **Where is my progress?** In `ShapeRoad2/Saved/SaveGames`, inside the game's folder. Copy it to take your progress to another PC. Updates never touch it.
 
 **It runs slowly.** Settings, Graphics: lower the render resolution first, then the shadows.
+
+**My controller does nothing.** Close programs that take it over, press any button on it, and keep the game's window in front. PlayStation controllers work by cable and by Bluetooth. They only vibrate by cable.
+
+**Is there an iPhone version?** Not yet.
 
 **Does it go online?** Only to ask GitHub whether a newer version is out, when it starts. You can switch that off under Settings, Game.
 

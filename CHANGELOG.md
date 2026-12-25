@@ -1,5 +1,48 @@
 # Changelog
 
+## 1.5.0 - Standoff
+
+*December 25, 2026*
+
+The Mechanical Bird lands, with a phoenix for a second look. The whole game now plays with a controller, and it fits itself to the ROG Ally.
+
+**The Mechanical Bird**
+
+- A robot raptor with railguns on its shoulders and lasers in its eyes. $10,000 to place, one per player, unlocked for 7,750 Shards.
+- It has no range of its own. It flies from tower to tower and fights inside their ranges, yours or a teammate's.
+- Its eyes burn without a pause until they overheat, then cool for 6 seconds. The shoulder guns never stop.
+- It sees everything, but only its eyes can hit an enemy that is hidden.
+- Eternal Aegis, at level 5: a laser cannon as big as the bird flies in and fires 4 plasma rays of 5,000 damage each.
+
+**Aether Apex**
+
+- The first skin: a phoenix of living fire. Its magma armor and its crown of burning horns grow with every level.
+- It comes with The Mechanical Bird. Choose it in the armory, under Look.
+- Its Eternal Aegis calls down a god of magma rock instead of a cannon.
+
+**Controllers**
+
+- Play everything with an Xbox or PlayStation controller: every menu and every match.
+- The screen shows what each button does right now, with the pictures of the controller in your hands.
+- An on-screen keyboard for names and chat, and vibration you can switch off.
+- Every button is listed under Settings, Controller.
+
+**ROG Ally and other handhelds**
+
+- The game recognises Windows handhelds and sets itself up: full screen, bigger text, and graphics to match the chip.
+- New render resolution setting, Automatic: it gives way a little when things get busy, to keep the game smooth.
+- Touchscreens work too: tap to select, drag to move, pinch to zoom.
+- There is a download for handhelds on the game's page.
+
+**Title screen**
+
+- The Mechanical Bird and Aether Apex, eye to eye. The older title screens are still there, under Customize.
+
+**Settings**
+
+- Text and panels can be made bigger or smaller (Settings, Game).
+- The settings have a page for controllers.
+
 ## 1.4.5 - Fair Trade
 
 *December 24, 2026*
