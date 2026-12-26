@@ -4,17 +4,17 @@
 
 ![The title screen](pictures/title.jpg)
 
-> Current version: **1.5.0 "Standoff"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
+> Current version: **1.5.5 "Reforged"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
 
-**Jump to:** [Download](#download) · [Features](#features) · [New: the standoff](#new-the-standoff) · [Controllers](#controllers-and-handhelds) · [Three kings](#three-kings) · [Marserator](#marserator) · [All 40 towers](#all-40-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
+**Jump to:** [Download](#download) · [Features](#features) · [New: the Legion, reforged](#new-the-legion-reforged) · [The Mechanical Bird](#the-mechanical-bird) · [Controllers](#controllers-and-handhelds) · [Three kings](#three-kings) · [Marserator](#marserator) · [All 40 towers](#all-40-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
 
 ## Download
 
 | You play on | Download |
 | --- | --- |
-| **Windows PC**, mouse and keyboard | [TheShapeRoad2-v1.5.0-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.0/TheShapeRoad2-v1.5.0-win64.zip) |
-| **Windows PC**, Xbox or PlayStation controller | [TheShapeRoad2-v1.5.0-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.0/TheShapeRoad2-v1.5.0-win64.zip) (the same one: just plug the controller in) |
-| **ROG Ally**, Ally X, Xbox Ally, Legion Go, MSI Claw and other Windows handhelds | [TheShapeRoad2-v1.5.0-ROG-Ally-handheld.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.0/TheShapeRoad2-v1.5.0-ROG-Ally-handheld.zip) |
+| **Windows PC**, mouse and keyboard | [TheShapeRoad2-v1.5.5-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.5/TheShapeRoad2-v1.5.5-win64.zip) |
+| **Windows PC**, Xbox or PlayStation controller | [TheShapeRoad2-v1.5.5-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.5/TheShapeRoad2-v1.5.5-win64.zip) (the same one: just plug the controller in) |
+| **ROG Ally**, Ally X, Xbox Ally, Legion Go, MSI Claw and other Windows handhelds | [TheShapeRoad2-v1.5.5-ROG-Ally-handheld.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.5/TheShapeRoad2-v1.5.5-ROG-Ally-handheld.zip) |
 
 Unpack it anywhere you like and run **ShapeRoad2.exe**. All versions are on the [releases page](https://github.com/Wmelon1/the-shape-road-2/releases).
 
@@ -37,7 +37,7 @@ Windows may warn you the first time, because the game isn't signed: choose *More
 - **An armory with a stage**: see any tower up close at any level, watch its animations, and read what the next upgrade changes.
 - **Title screens you can keep**: a big update can bring a new one, and Customize lets you go back to the one you like best.
 - **Hover anything** for a card with its health, armor, damage, range and what it can hit.
-- **Sandbox**: unlimited money, no limits, every tower to try, and up to ten times the speed.
+- **Sandbox**: unlimited money and lives, no limits, every tower to try, and up to ten times the speed. Or play it custom: an empty map, and you send the enemies.
 
 | | |
 | --- | --- |
@@ -45,9 +45,23 @@ Windows may warn you the first time, because the game isn't signed: choose *More
 | ![The Void](pictures/void.jpg) | ![A tower's card](pictures/hover.jpg) |
 | ![The armory](pictures/armory.jpg) | ![The bestiary](pictures/bestiary.jpg) |
 
-## New: the standoff
+## New: the Legion, reforged
 
-Update 1.5 brings the most expensive tower in the game, and the first tower with a second look.
+Update 1.5.5 builds the whole Obsidian Legion again: 26 soldiers and beasts and 8 minibosses, with new bodies, new walks and new powers.
+
+![The Obsidian Legion](pictures/legion.jpg)
+
+Rank shows. The beasts are living lava, and the soldiers, priests and champions wear their king's black plate, worn gold and scorched red. They charge, burrow, raise shields and heal each other, and every miniboss fights with attacks and effects of its own.
+
+The sandbox grew too. Pick any map, play it **custom**, and there are no waves: you send the enemies.
+
+![The custom sandbox](pictures/custom.jpg)
+
+Any enemy or boss, one at a time or fifty at once, as strong as you like, down the road you choose. Lives are unlimited in every sandbox now, so nothing ends before you want it to.
+
+## The Mechanical Bird
+
+The most expensive tower in the game, and the first tower with a second look, came with update 1.5.
 
 ![The Mechanical Bird over the road](pictures/bird.jpg)
 

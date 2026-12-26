@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.5.5 - Reforged
+
+*December 25, 2026*
+
+The Obsidian Legion marches with new bodies, new walks and new powers. And the sandbox lets you send the enemies yourself.
+
+**The Obsidian Legion, reforged**
+
+- All 26 of its soldiers and beasts and all 8 of its minibosses are modelled and animated from scratch. Vulkaros keeps his throne as he was.
+- Rank shows. Beasts are living lava; soldiers, priests and champions wear the king's black plate, worn gold and scorched red.
+- Every miniboss attack has effects of its own: ash wings, molten rock, walls that rise as fire and set to black glass.
+- The rank and file use their powers where you can see it. They charge, burrow, raise shields, heal and call each other on.
+- A full road of them runs about half again as fast as the old Legion did.
+
+**Custom sandbox**
+
+- Pick any map and get it with nobody on it. Then send whoever you want: every enemy, miniboss and boss in the game, one at a time or fifty at once.
+- Set how much health they come with, which road they take, and which elite powers they carry.
+- Clear the road with one button. The music follows whoever you sent last.
+- Find it under Sandbox, below the modes. The panel opens and closes with O.
+
+**Sandbox**
+
+- Lives are unlimited now, on every mode. Nothing that reaches the Core can end a sandbox match.
+
+**Also new**
+
+- Press Enter to talk in the chat, even when you play alone.
+
 ## 1.5.0 - Standoff
 
 *December 25, 2026*
