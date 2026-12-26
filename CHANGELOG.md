@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.5.6 - Signal
+
+*December 25, 2026*
+
+A small one: the game no longer misses updates when the internet is slow to wake up.
+
+**Updates**
+
+- The game used to look for a new version once, right after it started. If the Wi-Fi wasn't connected yet, as on a handheld that has just woken up, it said nothing and never looked again.
+- Now it keeps looking until it gets an answer, and again every half hour, so an update shows up even while the game is open.
+- If GitHub is busy, it asks in a second place.
+- When there is no internet, the main menu says so.
+
 ## 1.5.5 - Reforged
 
 *December 25, 2026*

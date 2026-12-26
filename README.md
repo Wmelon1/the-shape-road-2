@@ -4,7 +4,7 @@
 
 ![The title screen](pictures/title.jpg)
 
-> Current version: **1.5.5 "Reforged"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
+> Current version: **1.5.6 "Signal"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
 
 **Jump to:** [Download](#download) · [Features](#features) · [New: the Legion, reforged](#new-the-legion-reforged) · [The Mechanical Bird](#the-mechanical-bird) · [Controllers](#controllers-and-handhelds) · [Three kings](#three-kings) · [Marserator](#marserator) · [All 40 towers](#all-40-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
 
@@ -12,9 +12,9 @@
 
 | You play on | Download |
 | --- | --- |
-| **Windows PC**, mouse and keyboard | [TheShapeRoad2-v1.5.5-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.5/TheShapeRoad2-v1.5.5-win64.zip) |
-| **Windows PC**, Xbox or PlayStation controller | [TheShapeRoad2-v1.5.5-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.5/TheShapeRoad2-v1.5.5-win64.zip) (the same one: just plug the controller in) |
-| **ROG Ally**, Ally X, Xbox Ally, Legion Go, MSI Claw and other Windows handhelds | [TheShapeRoad2-v1.5.5-ROG-Ally-handheld.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.5/TheShapeRoad2-v1.5.5-ROG-Ally-handheld.zip) |
+| **Windows PC**, mouse and keyboard | [TheShapeRoad2-v1.5.6-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-win64.zip) |
+| **Windows PC**, Xbox or PlayStation controller | [TheShapeRoad2-v1.5.6-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-win64.zip) (the same one: just plug the controller in) |
+| **ROG Ally**, Ally X, Xbox Ally, Legion Go, MSI Claw and other Windows handhelds | [TheShapeRoad2-v1.5.6-ROG-Ally-handheld.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-ROG-Ally-handheld.zip) |
 
 Unpack it anywhere you like and run **ShapeRoad2.exe**. All versions are on the [releases page](https://github.com/Wmelon1/the-shape-road-2/releases).
 

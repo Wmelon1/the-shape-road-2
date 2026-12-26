@@ -1,0 +1,20 @@
+{
+ "tag_name": "v1.5.6",
+ "name": "The Shape Road 2 v1.5.6 - Signal",
+ "body": "- The game used to look for a new version once, right after it started. If the Wi-Fi wasn't connected yet, as on a handheld that has just woken up, it said nothing and never looked again.\n- Now it keeps looking until it gets an answer, and again every half hour, so an update shows up even while the game is open.",
+ "html_url": "https://github.com/Wmelon1/the-shape-road-2/releases/tag/v1.5.6",
+ "assets": [
+  {
+   "name": "TheShapeRoad2-v1.5.6-win64.zip",
+   "size": 2109345556,
+   "digest": "sha256:2fface556c1713f0b9886faa13c9e0e88b2bfe8ddfe9730314fe8f1041f89f79",
+   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-win64.zip"
+  },
+  {
+   "name": "TheShapeRoad2-v1.5.6-ROG-Ally-handheld.zip",
+   "size": 2109346055,
+   "digest": "sha256:ae3af9f382d15549cc8d136f0777f7c36d6a9a1c281d1484a8ab5ece6f1af1b6",
+   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-ROG-Ally-handheld.zip"
+  }
+ ]
+}
