@@ -4,7 +4,7 @@
 
 ![The title screen](pictures/title.jpg)
 
-> Current version: **1.5.6 "Signal"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
+> Current version: **1.5.7 "Together"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
 
 **Jump to:** [Download](#download) · [Features](#features) · [New: the Legion, reforged](#new-the-legion-reforged) · [The Mechanical Bird](#the-mechanical-bird) · [Controllers](#controllers-and-handhelds) · [Three kings](#three-kings) · [Marserator](#marserator) · [All 40 towers](#all-40-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
 
@@ -12,9 +12,9 @@
 
 | You play on | Download |
 | --- | --- |
-| **Windows PC**, mouse and keyboard | [TheShapeRoad2-v1.5.6-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-win64.zip) |
-| **Windows PC**, Xbox or PlayStation controller | [TheShapeRoad2-v1.5.6-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-win64.zip) (the same one: just plug the controller in) |
-| **ROG Ally**, Ally X, Xbox Ally, Legion Go, MSI Claw and other Windows handhelds | [TheShapeRoad2-v1.5.6-ROG-Ally-handheld.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-ROG-Ally-handheld.zip) |
+| **Windows PC**, mouse and keyboard | [TheShapeRoad2-v1.5.7-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.7/TheShapeRoad2-v1.5.7-win64.zip) |
+| **Windows PC**, Xbox or PlayStation controller | [TheShapeRoad2-v1.5.7-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.7/TheShapeRoad2-v1.5.7-win64.zip) (the same one: just plug the controller in) |
+| **ROG Ally**, Ally X, Xbox Ally, Legion Go, MSI Claw and other Windows handhelds | [TheShapeRoad2-v1.5.7-ROG-Ally-handheld.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.7/TheShapeRoad2-v1.5.7-ROG-Ally-handheld.zip) |
 
 Unpack it anywhere you like and run **ShapeRoad2.exe**. All versions are on the [releases page](https://github.com/Wmelon1/the-shape-road-2/releases).
 
@@ -303,6 +303,8 @@ Catastrophic is fought in the Ancient Ruins and Void in the Void. The other mode
 Everyone needs the same version and has to be on the same network. One player chooses **Host LAN Game**. The others choose **Join LAN Game** and see it in the list, or type the host's IP address. The first time you host, let the game through the Windows firewall on **private** networks (it uses UDP port 7777).
 
 Everybody has their own money and builds their own towers. Alone you can place 40 towers. In a pair it is 30 each, with three players 25, and with four 20.
+
+The more of you there are, the more health the enemies have, and it grows from wave to wave. On Hard, three players face x1.7 at first and x3.3 by the last wave. For four it's x2.3 up to x5.6. Every mode has its own numbers, and the lobby shows them before you start. Everyone starts with the same cash as a player on their own, and the money for defeated enemies is shared.
 
 ## Questions
 

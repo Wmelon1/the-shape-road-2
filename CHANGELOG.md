@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.5.7 - Together
+
+*December 26, 2026*
+
+Playing together is a real fight again. The more of you there are, the tougher the enemies get, and everyone starts with full pockets.
+
+**Harder together**
+
+- Enemies now have much more health the more players there are, and it grows from wave to wave. On Hard, three players face x1.7 at first and x3.3 by the last wave. For four it's x2.3 up to x5.6.
+- Two players feel it least, three and four the most. Every mode has its own numbers, and the lobby shows them before you start.
+- Playing alone is unchanged.
+
+**Full pockets**
+
+- Everyone starts with the same cash as a player on their own, however many of you there are.
+- Once the waves start, the money for defeated enemies is shared as before.
+
+**An icon of its own**
+
+- The game has a new icon: the Mechanical Bird and Aether Apex, beak to beak.
+- After its first start the game is in your Start menu. Windows search finds it, and you can pin it to the taskbar from there. Settings has a switch for it.
+
 ## 1.5.6 - Signal
 
 *December 25, 2026*

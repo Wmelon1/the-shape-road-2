@@ -1,20 +1,20 @@
 {
- "tag_name": "v1.5.6",
- "name": "The Shape Road 2 v1.5.6 - Signal",
- "body": "- The game used to look for a new version once, right after it started. If the Wi-Fi wasn't connected yet, as on a handheld that has just woken up, it said nothing and never looked again.\n- Now it keeps looking until it gets an answer, and again every half hour, so an update shows up even while the game is open.",
- "html_url": "https://github.com/Wmelon1/the-shape-road-2/releases/tag/v1.5.6",
+ "tag_name": "v1.5.7",
+ "name": "The Shape Road 2 v1.5.7 - Together",
+ "body": "- Enemies now have much more health the more players there are, and it grows from wave to wave. On Hard, three players face x1.7 at first and x3.3 by the last wave. For four it's x2.3 up to x5.6.\n- Two players feel it least, three and four the most. Every mode has its own numbers, and the lobby shows them before you start.\n- Everyone starts with the same cash as a player on their own, however many of you there are.\n- Once the waves start, the money for defeated enemies is shared as before.\n- The game has a new icon: the Mechanical Bird and Aether Apex, beak to beak.\n- After its first start the game is in your Start menu. Windows search finds it, and you can pin it to the taskbar from there. Settings has a switch for it.",
+ "html_url": "https://github.com/Wmelon1/the-shape-road-2/releases/tag/v1.5.7",
  "assets": [
   {
-   "name": "TheShapeRoad2-v1.5.6-win64.zip",
-   "size": 2109345556,
-   "digest": "sha256:2fface556c1713f0b9886faa13c9e0e88b2bfe8ddfe9730314fe8f1041f89f79",
-   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-win64.zip"
+   "name": "TheShapeRoad2-v1.5.7-win64.zip",
+   "size": 2109757486,
+   "digest": "sha256:89a8a7915485be1cc6b47d69340e46f071874f394dbdee82783d6778f62cb1f7",
+   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.7/TheShapeRoad2-v1.5.7-win64.zip"
   },
   {
-   "name": "TheShapeRoad2-v1.5.6-ROG-Ally-handheld.zip",
-   "size": 2109346055,
-   "digest": "sha256:ae3af9f382d15549cc8d136f0777f7c36d6a9a1c281d1484a8ab5ece6f1af1b6",
-   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.6/TheShapeRoad2-v1.5.6-ROG-Ally-handheld.zip"
+   "name": "TheShapeRoad2-v1.5.7-ROG-Ally-handheld.zip",
+   "size": 2109757985,
+   "digest": "sha256:1d3be9b9b1d7bf383d645de680fe058b781ad699b8d69a371cec7091657fdf50",
+   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.7/TheShapeRoad2-v1.5.7-ROG-Ally-handheld.zip"
   }
  ]
 }
