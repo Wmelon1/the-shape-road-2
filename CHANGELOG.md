@@ -1,5 +1,49 @@
 # Changelog
 
+## 1.6.0 - Overwritten
+
+*December 28, 2026*
+
+The campaign begins. The shapes got up, something purple is writing over them, and it has forty waves for you.
+
+**Campaign**
+
+- A new mode: forty waves on maps of their own, with a boss at the end, as hard as Hard. The first chapter, Overwritten, is here. Three more will follow in later updates.
+- Find it in the main menu, or under Campaign when you choose a map. It works alone and with friends.
+
+**Corrupted shapes**
+
+- Thirty new enemies, and every muscle, bone and tooth of theirs is a shape of its own. Half were people once, half were beasts.
+- Four new minibosses: Quadrax, the Choir, Vertex and the Overwriter.
+- At the end waits Axiom, the Shape God. He has no eyes, no nose and no mouth, and he doesn't need them.
+
+**New kinds of enemy**
+
+- Rushers are insanely fast and push the front. Slows only work half as well on them.
+- Healers knit everything near them back together, or hang fresh shields on it.
+- Helpers make everyone around them walk faster.
+
+**Two very long maps**
+
+- First Draft: a star drawn in one stroke. Stand in the middle and every line of it goes past you.
+- Strikethrough: one road writes, the other crosses it out.
+- Both have straight roads with hard corners, so a good spot really sees the road.
+
+**Inventory**
+
+- A new place for what you earn on the road.
+- Whoever beats Overwritten finds a scroll in it. It tells how all of this began. If you have already won, it is waiting for you.
+
+**Main menu**
+
+- The buttons are on two pages now: Play and Collection. Turn them with the arrows, the wheel, the arrow keys, or LB and RB.
+- A new title screen: Axiom reaches for a star, and something reaches for Axiom. The old ones are still in Customize.
+- A new icon to go with it.
+
+**Music**
+
+- Overwritten has songs of its own: one from the first wave, one from wave 20, one from wave 35, and two for Axiom: one for each side of him.
+
 ## 1.5.8 - Handshake
 
 *December 27, 2026*

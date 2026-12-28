@@ -1,22 +1,22 @@
 # The Shape Road 2
 
-**A 3D tower defence where every tower and every enemy is built out of shapes.** The road runs through five worlds, and something is coming down it. Hold it with 40 towers, from glossy orb-folk heroes to clockwork turrets and crystal spirits, on your own or with up to three friends on the same network.
+**A 3D tower defence where every tower and every enemy is built out of shapes.** The road runs through six worlds, and something is coming down it. Hold it with 40 towers, from glossy orb-folk heroes to clockwork turrets and crystal spirits, on your own or with up to three friends on the same network.
 
 ![The title screen](pictures/title.jpg)
 
-> Current version: **1.5.8 "Handshake"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
+> Current version: **1.6.0 "Overwritten"**. Windows 10 and 11, 64-bit. Made in Unreal Engine 5. Free. The sequel to [The Shape Road](https://github.com/Wmelon1/the-shape-road).
 
-**Jump to:** [Download](#download) · [Features](#features) · [New: the Legion, reforged](#new-the-legion-reforged) · [The Mechanical Bird](#the-mechanical-bird) · [Controllers](#controllers-and-handhelds) · [Three kings](#three-kings) · [Marserator](#marserator) · [All 40 towers](#all-40-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
+**Jump to:** [Download](#download) · [Features](#features) · [New: Overwritten](#new-overwritten) · [The Legion](#the-obsidian-legion) · [The Mechanical Bird](#the-mechanical-bird) · [Controllers](#controllers-and-handhelds) · [Three kings](#three-kings) · [Marserator](#marserator) · [All 40 towers](#all-40-towers) · [Final bosses](#the-final-bosses) · [Enemies](#minibosses-and-enemies) · [Modes and maps](#modes-and-maps) · [Controls](#controls) · [Co-op](#lan-co-op) · [Questions](#questions)
 
 ## Download
 
 | You play on | Download |
 | --- | --- |
-| **Windows PC**, mouse and keyboard | [TheShapeRoad2-v1.5.8-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.8/TheShapeRoad2-v1.5.8-win64.zip) |
-| **Windows PC**, Xbox or PlayStation controller | [TheShapeRoad2-v1.5.8-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.8/TheShapeRoad2-v1.5.8-win64.zip) (the same one: just plug the controller in) |
-| **ROG Ally**, Ally X, Xbox Ally, Legion Go, MSI Claw and other Windows handhelds | [TheShapeRoad2-v1.5.8-ROG-Ally-handheld.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.8/TheShapeRoad2-v1.5.8-ROG-Ally-handheld.zip) |
+| **Windows PC**, mouse and keyboard | [TheShapeRoad2-v1.6.0-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-win64.zip) **and** [TheShapeRoad2-v1.6.0-win64-2.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-win64-2.zip) |
+| **Windows PC**, Xbox or PlayStation controller | [TheShapeRoad2-v1.6.0-win64.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-win64.zip) **and** [TheShapeRoad2-v1.6.0-win64-2.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-win64-2.zip) (the same: just plug the controller in) |
+| **ROG Ally**, Ally X, Xbox Ally, Legion Go, MSI Claw and other Windows handhelds | [TheShapeRoad2-v1.6.0-ROG-Ally-handheld.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-ROG-Ally-handheld.zip) **and** [TheShapeRoad2-v1.6.0-ROG-Ally-handheld-2.zip](https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-ROG-Ally-handheld-2.zip) |
 
-Unpack it anywhere you like and run **ShapeRoad2.exe**. All versions are on the [releases page](https://github.com/Wmelon1/the-shape-road-2/releases).
+**The game comes in two files, and you need both.** Unpack them into the same folder (say yes if Windows asks whether to merge folders) and run **ShapeRoad2.exe**. All versions are on the [releases page](https://github.com/Wmelon1/the-shape-road-2/releases).
 
 Windows may warn you the first time, because the game isn't signed: choose *More info*, then *Run anyway*. From then on the game looks after itself. When a newer version is out, the main menu says so, one click downloads it, and a restart swaps it in. Your progress stays.
 
@@ -25,9 +25,10 @@ Windows may warn you the first time, because the game isn't signed: choose *More
 - **40 towers in three classes**: 19 for offense, 15 for defense and 6 for support. Bring six to a match. Every upgrade changes the model, not just the numbers, and every tower has its own animations for resting, standing guard and attacking.
 - **Final bosses worth meeting**: every one has its own way of moving, its own attacks and a second phase. Briars tear up the road, red-hot saws fall from the sky, lava breaks through the ground.
 - **Upgrade paths**: Marserator is the first tower that splits in two. Pick a path at level 3, and the other one locks.
-- **176 enemies in five families**, among them 37 minibosses and 7 final bosses. They fly, hide, shield and heal each other, stun your towers and call for help. Final bosses change when they are hurt.
-- **Six modes**: Easy, Normal, Hard, Catastrophic, Void and Endless, from 20 waves to as many as you can take.
-- **25 maps in five worlds**, each with its own light, weather and music. The hard ones have two gates and two Cores to defend at once.
+- **211 enemies in six families**, among them 41 minibosses and 8 final bosses. They fly, hide, shield and heal each other, stun your towers and call for help. Final bosses change when they are hurt.
+- **A campaign**: forty hard waves on two maps of their own, with a god at the end. It is the first chapter of several.
+- **Six more modes**: Easy, Normal, Hard, Catastrophic, Void and Endless, from 20 waves to as many as you can take.
+- **27 maps in six worlds**, each with its own light, weather and music. The hard ones have two gates and two Cores to defend at once.
 - **Units on the road**: Merc King and Vehicle Base send their own people, hover vehicles and drones to meet the enemy halfway.
 - **Abilities on their own keys**: call meteors, shake the ground, hold a whole wave still, throw electric traps or open a missile turret on a shoulder.
 - **Controllers**: every menu and every match with an Xbox or PlayStation controller, with its own button pictures on the screen.
@@ -45,9 +46,29 @@ Windows may warn you the first time, because the game isn't signed: choose *More
 | ![The Void](pictures/void.jpg) | ![A tower's card](pictures/hover.jpg) |
 | ![The armory](pictures/armory.jpg) | ![The bestiary](pictures/bestiary.jpg) |
 
-## New: the Legion, reforged
+## New: Overwritten
 
-Update 1.5.5 builds the whole Obsidian Legion again: 26 soldiers and beasts and 8 minibosses, with new bodies, new walks and new powers.
+The first chapter of the campaign, in update 1.6. Before there was a road, somebody drew the ball, the block and the cone, and gave them muscles and teeth. Now they are up and walking, and something purple is writing over them.
+
+![All the creatures of Overwritten](pictures/overwritten.jpg)
+
+Thirty new enemies, four minibosses and Axiom, the Shape God, over forty waves. Every muscle, bone and tooth is a shape of its own. There are new kinds of trouble among them:
+
+- **Rushers** are insanely fast and push the front. Slows only work half as well on them.
+- **Healers** knit everything near them back together, or hang fresh shields on it.
+- **Helpers** make everyone around them walk faster.
+
+![Axiom, the Shape God](pictures/axiom.jpg)
+
+It is fought on two very long maps with straight roads and hard corners, so a good spot really sees the road. **First Draft** is a star drawn in one stroke. **Strikethrough** has two roads, and one crosses the other out.
+
+![First Draft and Strikethrough](pictures/campaign-maps.jpg)
+
+Whoever beats it finds something in the new **Inventory**. It is worth reading.
+
+## The Obsidian Legion
+
+Update 1.5.5 built the whole Obsidian Legion again: 26 soldiers and beasts and 8 minibosses, with new bodies, new walks and new powers.
 
 ![The Obsidian Legion](pictures/legion.jpg)
 
@@ -211,12 +232,13 @@ They earn, mend and make the others better.
 | **Vorthane, the Nightfall Blade** | Void | 550,000 | The Exomonarch's sword: a lord in black void-glass who walks like an execution. |
 | **Nyxara, the Still Tempest** | Void | 550,000 | The Exomonarch's mind: she sits blindfolded on a lotus, a wheel of eight crystal swords turning behind her. |
 | **The Exomonarch** | Void | 900,000 | The goddess of the void. She hardly moves. A finger, a turn of the head, and the sky comes down. |
+| **Axiom, the Shape God** | Overwritten | 320,000 | The Shape God, at the end of the campaign: flawless pale stone, gold in the seams, five perfect solids going round him. No eyes, no nose, no mouth. He made every shape there is, and then something wrote over him. |
 
 They attack your towers, call their armies, and change once you have hurt them enough. Vorthane and Nyxara come before their queen does.
 
 ## Minibosses and enemies
 
-37 minibosses walk in along the way, each with an attack of its own. Harder ones pay more. Here are 18 of them:
+41 minibosses walk in along the way, each with an attack of its own. Harder ones pay more. Here are 18 of them:
 
 ![Some of the minibosses](pictures/minibosses.jpg)
 
@@ -231,6 +253,7 @@ And some of the rank and file, five from each family:
 | Obsidian Legion | Hard | 35 |
 | Ancient Ruins | Catastrophic | 46 |
 | The Void | Void | 57 |
+| Overwritten | Overwritten | 35 |
 
 Later waves send older enemies back changed: hulking, quickened, cloaked, regenerating, armored, shielded, taunting or unstoppable.
 
@@ -244,6 +267,7 @@ Later waves send older enemies back changed: hulking, quickened, cloaked, regene
 | **Catastrophic** | 45 | 60 | $800 | Ancient Ruins |
 | **Void** | 50 | 50 | $3,000 | The Void |
 | **Endless** | no end | 100 | $800 | Every family, one after another |
+| **Overwritten** | 40 | 80 | $700 | Overwritten |
 
 | World | What it looks like | Maps |
 | --- | --- | --- |
@@ -252,8 +276,9 @@ Later waves send older enemies back changed: hulking, quickened, cloaked, regene
 | **Magma Wastes** | Lava lakes, volcanoes and ash | The Coiled Wyrm, Wyrmbone Trail, Forked Tongue, Ramhorn Gorge, Caldera Divide |
 | **Ancient Ruins** | Fallen temples in a low sun | Amphitheatre of Echoes, Meander Court, Court of the Serpent Idol, Temple of Two Suns, Sundered Colonnade |
 | **The Void** | Glass trees and dead stars, far from anywhere | Orrery of Dust, Glasswood Drift, Spiral of Broken Stars, Event Horizon, The Pale Constellation |
+| **The Drafting Table** | Graph paper, giant pencils and basic shapes, with something purple writing over them | First Draft, Strikethrough |
 
-Catastrophic is fought in the Ancient Ruins and Void in the Void. The other modes go anywhere.
+Overwritten is fought on its own two maps, Catastrophic in the Ancient Ruins and Void in the Void. The other modes go anywhere else.
 
 ![Choosing a map](pictures/maps.jpg)
 

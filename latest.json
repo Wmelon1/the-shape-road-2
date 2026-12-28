@@ -1,20 +1,32 @@
 {
- "tag_name": "v1.5.8",
- "name": "The Shape Road 2 v1.5.8 - Handshake",
- "body": "- On some devices, an update could stay at 0% although the internet was fine. The game relied only on the security certificates Windows already had, and one of those may have been missing.\n- It now brings the full list of trusted authorities itself, the same one Firefox uses.",
- "html_url": "https://github.com/Wmelon1/the-shape-road-2/releases/tag/v1.5.8",
+ "tag_name": "v1.6.0",
+ "name": "The Shape Road 2 v1.6.0 - Overwritten",
+ "body": "- A new mode: forty waves on maps of their own, with a boss at the end, as hard as Hard. The first chapter, Overwritten, is here. Three more will follow in later updates.\n- Find it in the main menu, or under Campaign when you choose a map. It works alone and with friends.\n- Thirty new enemies, and every muscle, bone and tooth of theirs is a shape of its own. Half were people once, half were beasts.\n- Four new minibosses: Quadrax, the Choir, Vertex and the Overwriter.\n- Rushers are insanely fast and push the front. Slows only work half as well on them.\n- Healers knit everything near them back together, or hang fresh shields on it.\n- First Draft: a star drawn in one stroke. Stand in the middle and every line of it goes past you.\n- Strikethrough: one road writes, the other crosses it out.\n- A new place for what you earn on the road.\n- Whoever beats Overwritten finds a scroll in it. It tells how all of this began. If you have already won, it is waiting for you.\n- The buttons are on two pages now: Play and Collection. Turn them with the arrows, the wheel, the arrow keys, or LB and RB.\n- A new title screen: Axiom reaches for a star, and something reaches for Axiom. The old ones are still in Customize.\n- Overwritten has songs of its own: one from the first wave, one from wave 20, one from wave 35, and two for Axiom: one for each side of him.",
+ "html_url": "https://github.com/Wmelon1/the-shape-road-2/releases/tag/v1.6.0",
  "assets": [
   {
-   "name": "TheShapeRoad2-v1.5.8-win64.zip",
-   "size": 2109989121,
-   "digest": "sha256:c10233e44bb81e99786a74fe3ab0534ffc214698412cc92db48708d3628aba8b",
-   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.8/TheShapeRoad2-v1.5.8-win64.zip"
+   "name": "TheShapeRoad2-v1.6.0-win64.zip",
+   "size": 248837742,
+   "digest": "sha256:85384321df51ce10d4d748880c9dbbc46d38ca48d1b4d24a546d4da870003d6b",
+   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-win64.zip"
   },
   {
-   "name": "TheShapeRoad2-v1.5.8-ROG-Ally-handheld.zip",
-   "size": 2109989620,
-   "digest": "sha256:61c4d0cc88085829a964b37e478e2a38ee5fac22968ad790b993cb92496a56fe",
-   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.5.8/TheShapeRoad2-v1.5.8-ROG-Ally-handheld.zip"
+   "name": "TheShapeRoad2-v1.6.0-win64-2.zip",
+   "size": 1938423856,
+   "digest": "sha256:79b5baba59bef380095dadebf1c39cbe723fa3a20220f651c40966198bb95679",
+   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-win64-2.zip"
+  },
+  {
+   "name": "TheShapeRoad2-v1.6.0-ROG-Ally-handheld.zip",
+   "size": 248838241,
+   "digest": "sha256:4c17bbebd6c3c8d822aa5c6c885702aad5946e57887957ac4a244af10ef1154b",
+   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-ROG-Ally-handheld.zip"
+  },
+  {
+   "name": "TheShapeRoad2-v1.6.0-ROG-Ally-handheld-2.zip",
+   "size": 1938423856,
+   "digest": "sha256:79b5baba59bef380095dadebf1c39cbe723fa3a20220f651c40966198bb95679",
+   "browser_download_url": "https://github.com/Wmelon1/the-shape-road-2/releases/download/v1.6.0/TheShapeRoad2-v1.6.0-ROG-Ally-handheld-2.zip"
   }
  ]
 }
