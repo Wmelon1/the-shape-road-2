@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.8 - Handshake
+
+*December 27, 2026*
+
+A small one: the game now brings its own list of whom to trust when it fetches an update.
+
+**Updates**
+
+- On some devices, an update could stay at 0% although the internet was fine. The game relied only on the security certificates Windows already had, and one of those may have been missing.
+- It now brings the full list of trusted authorities itself, the same one Firefox uses.
+- If your game gets stuck at 0% on the way to this version, download it from the game's page once. To keep your progress, copy the folder ShapeRoad2/Saved from the old game into the new one.
+
 ## 1.5.7 - Together
 
 *December 26, 2026*
